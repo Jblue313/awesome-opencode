@@ -1,0 +1,4 @@
+name: EverMe
+repo: https://github.com/EverMind-AI/EverMe
+tagline: Shared cross-agent memory for OpenCode and other coding agents, installed with one command.
+description: Open-source CLI and plugin suite (Apache-2.0) for cross-device, cross-agent memory. For OpenCode, `evercli plugin install opencode` adds an EverMe MCP server entry to ~/.config/opencode/opencode.json (it is an MCP integration, not an OpenCode plugin).
